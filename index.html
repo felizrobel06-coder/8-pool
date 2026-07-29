@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+<title>Billar Pro — Original HTML5 Pool</title>
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="app">
+
+    <!-- Barra superior: puntuación, temporizador y energía -->
+    <header id="top-bar">
+      <div class="hud-pill" id="energy-pill">
+        <span class="icon">⚡</span><span id="hud-energy">3</span>
+      </div>
+      <div class="hud-pill score-pill">
+        <span class="label">PUNTOS</span>
+        <span id="hud-score">0</span>
+      </div>
+      <div class="hud-pill" id="timer-pill">
+        <span class="icon">⏱</span><span id="hud-timer">3:00</span>
+      </div>
+    </header>
+
+    <!-- Área de juego -->
+    <main id="table-container">
+      <canvas id="table-canvas"></canvas>
+    </main>
+
+    <!-- Columna de habilidades -->
+    <aside id="skill-column">
+      <button class="skill-btn" id="skill-guide" title="Línea guía">
+        <span class="skill-icon">📏</span>
+        <span class="skill-count" id="skill-guide-count">3</span>
+      </button>
+      <button class="skill-btn" id="skill-reset" title="Reiniciar bola blanca">
+        <span class="skill-icon">↺</span>
+        <span class="skill-count" id="skill-reset-count">3</span>
+      </button>
+      <button class="skill-btn" id="skill-mult" title="Multiplicador x20">
+        <span class="skill-icon">x20</span>
+        <span class="skill-count" id="skill-mult-count">3</span>
+      </button>
+    </aside>
+
+    <!-- Pantalla de fin de partida -->
+    <div id="game-over-overlay">
+      <div class="panel">
+        <h1>Fin de la partida</h1>
+        <p class="final-label">Puntuación total</p>
+        <p id="final-score">0</p>
+        <button id="restart-btn" onclick="location.reload()">Jugar de nuevo</button>
+      </div>
+    </div>
+
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
